@@ -74,7 +74,7 @@ const MoAI = (() => {
 			'hero.join': 'Dołącz do MoAI',
 			'hero.write': 'Napisz do nas',
 			'who.title': 'Kim jesteśmy?',
-			'who.body': 'Cześć! Tu Zespół MoAI z Politechniki Lubelskiej. Jesteśmy pasjonatami Sztucznej Inteligencji w praktycznym wydaniu. Skupiamy się na aktywnym promowaniu umiejętności i wiedzy na temat AI. Zrzeszamy najlepszych studentów z czterech wydziałów Poltechniki Lubelskiej.',
+			'who.body': 'Cześć! Tu Zespół MoAI z Politechniki Lubelskiej. Jesteśmy pasjonatami Sztucznej Inteligencji w praktycznym wydaniu. Skupiamy się na aktywnym promowaniu umiejętności i wiedzy na temat AI. Zrzeszamy najlepszych studentów z pięciu wydziałów Politechniki Lubelskiej.',
 			'members.seeAll': 'Zobacz wszystkich',
 			'events.title': 'Wydarzenia',
 			'events.body': 'Bierzemy udział w konkursach, hackathonach, konferencjach naukowych, spotkaniach z biznesem, seminariach i imprezach uczelnianych. Orgnizujemy własne wydarzenia zgodne z misją MoAI.',
@@ -88,7 +88,7 @@ const MoAI = (() => {
 			'projects.pageBody': 'Stawiamy na praktykę! Nasz interdyscyplinarny zespół uwielbia się uczyć i rozwiązywać nowe problemy. Sprawdź efekty naszej pracy:',
 			'join.title': 'Dołącz do MoAI',
 			'join.body': 'Chcesz działać z nami? Dołącz do Koła Naukowego MoAI – czekamy na Ciebie.',
-			'join.cta': 'Wypełnij formularz rekrutacyjny',
+			'join.cta': 'Rekrutacja',
 			'follow.title': 'Obserwuj nas',
 			'follow.body': 'Nie przegap eventów, warsztatów i aktualności.',
 			'contact.title': 'Chcesz współpracować?',
@@ -135,7 +135,7 @@ const MoAI = (() => {
 			'hero.join': 'Join MoAI',
 			'hero.write': 'Get in touch',
 			'who.title': 'Who we are',
-			'who.body': 'Hi – we’re the MoAI team at Lublin University of Technology. We’re passionate about putting AI into practice. We promote AI skills and knowledge, and bring together students from four faculties across the university.',
+			'who.body': 'Hi – we’re the MoAI team at Lublin University of Technology. We’re passionate about putting AI into practice. We promote AI skills and knowledge, and bring together students from five faculties across the university.',
 			'members.seeAll': 'See all members',
 			'events.title': 'Events',
 			'events.body': 'We take part in competitions, hackathons, academic conferences, business meetings, seminars and campus events. We also run our own events that match the MoAI mission.',
@@ -149,7 +149,7 @@ const MoAI = (() => {
 			'projects.pageBody': 'We learn by building. Our interdisciplinary team loves picking up new skills and solving new problems. Here’s some of our work:',
 			'join.title': 'Join MoAI',
 			'join.body': 'Want to work with us? Join the MoAI student research club – we are waiting for you.',
-			'join.cta': 'Fill in the recruitment form',
+			'join.cta': 'Recruitment',
 			'follow.title': 'Follow us',
 			'follow.body': 'Don’t miss our events, workshops and updates.',
 			'contact.title': 'Want to work together?',
@@ -175,6 +175,31 @@ const MoAI = (() => {
 	};
 
 	const PROJECT_EN = {
+		'pitstop-lublin': {
+			description: 'PIT STOP Lublin gives young men a 10-minute “check-up” of their head, fuel and chassis, and the AI assistant “Mechanic” takes them from the result to a concrete next step in Lublin: a visit, a talk or a reminder. This project won us the 2nd Urban Lab Challenge.',
+			alt: 'PIT STOP Lublin pitch cover from Urban Lab Challenge 2026: the “guy’s check-up” tagline and a dashboard-style gauge.'
+		},
+		foodops: {
+			description: 'A local AI agent for a food wholesaler that plans releases and deliveries when equipment or the internet fails. Every number in the plan is calculated and checked by code, while the model asks about gaps and explains decisions to the operator. Built at BHL 2026 for a JetBrains task.',
+			alt: 'FoodOps pitch cover from BHL 2026: the project logo and the operator panel after a cold-store failure.'
+		},
+		odnalezieni: {
+			description: 'When the network goes down in a crisis, phones pass an anonymous trace to each other over Bluetooth until it reaches the family, with no internet and no cell towers. Odnalezieni (“Found”) is our answer to the “Digital Shield” task at BHL 2026.',
+			alt: 'Odnalezieni pitch cover from BHL 2026: the tagline about finding loved ones when the network fails, over a stadium backdrop.'
+		},
+		'kompas-kompetencji': {
+			title: 'Competence Compass',
+			description: 'A guide for civil-service managers through first and periodic appraisals: from the job description, through observations and 49 behavioural indicators, to a ready PDF form. The AI assistant cites the regulations, and the decision always stays with the manager. A Ministry of Digital Affairs task from HackNation 2026.',
+			alt: 'Competence Compass pitch cover from HackNation 2026 for the Ministry of Digital Affairs: the sprawdz.my.kompetencje name and app summary.'
+		},
+		astrobalance: {
+			description: 'A health monitor for astronauts on long missions that works offline. It learns what is normal for each person and warns before a single value crosses a limit. In testing it caught 10 of 10 simulated infections, with a median lead of 5 days over fixed clinical limits. Built at the NASA Space Apps Challenge 2026.',
+			alt: 'Astrobalance pitch cover from the NASA Space Apps Challenge 2026: app summary, team and a phone screen with health data.'
+		},
+		'rcb-signal': {
+			description: 'An analytics layer on top of the Government Centre for Security’s warning system, built at HackYeah 2026 in the Open Defence track. It guides the duty officer from threat detection, through message quality checks and human approval, to simulated alert distribution and an after-action report.',
+			alt: 'RCB SIGNAL pitch cover from HackYeah 2026: the “From alert to action” tagline and the MoAI team.'
+		},
 		braidak: {
 			description: 'The winning AI assistant for the City of Lublin. Zero-cloud RAG on the Bielik model, ChromaDB, text-to-speech and a clear map of points of interest – local AI that runs on the city’s unstructured data.',
 			alt: 'brAIdak project graphic: an AI assistant for the City of Lublin.'
@@ -193,17 +218,21 @@ const MoAI = (() => {
 			alt: 'Secure Enclave Wallets dashboard: crisis wallets and an offline transaction console.'
 		},
 		moodify: {
-			description: 'A recommendation model that turns a mood description and a chosen genre into a personalised playlist. Mood and genre go in; a set of tracks for the moment comes out.'
+			description: 'A recommendation model that turns a mood description and a chosen genre into a personalised playlist. Mood and genre go in; a set of tracks for the moment comes out.',
+			alt: 'Moodify app mockup: mood and genre selection with a personalised playlist.'
 		},
 		inticheck: {
-			description: 'A neural-network triage system for dermatology. It ranks skin-image cases by risk and always leaves the final clinical decision to a doctor.'
+			description: 'A neural-network triage system for dermatology. It ranks skin-image cases by risk and always leaves the final clinical decision to a doctor.',
+			alt: 'IntiCheck interface: dermatology triage from skin photos with a risk score.'
 		},
 		taxifleet: {
-			description: 'A platform for monitoring and analysing taxi-fleet drivers. It collects signals from every ride and flags unusual patterns before they show up in the books.'
+			description: 'A platform for monitoring and analysing taxi-fleet drivers. It collects signals from every ride and flags unusual patterns before they show up in the books.',
+			alt: 'TaxiFleet dashboard: monitoring and analysis of taxi-fleet drivers.'
 		},
 		'planet-twin': {
 			title: 'Digital twin of a planet',
-			description: 'The winning Hack4Sages project – a digital twin of exoplanet TRAPPIST-1e called ExoStress Twin. Using NASA data, it simulates climate and water-mass transport in real time, including stellar flares and their effect on biosignatures.'
+			description: 'The winning Hack4Sages project – a digital twin of exoplanet TRAPPIST-1e called ExoStress Twin. Using NASA data, it simulates climate and water-mass transport in real time, including stellar flares and their effect on biosignatures.',
+			alt: 'ExoStress Twin graphic: a digital twin of exoplanet TRAPPIST-1e on NASA data.'
 		},
 		'promo-wz': {
 			title: 'Promoting the Faculty of Management',
@@ -244,7 +273,8 @@ const MoAI = (() => {
 		},
 		'dynamic-ui': {
 			title: 'Dynamic user interface',
-			description: 'A case study of an AI-assisted dynamic interface, built on a live Comarch brief during the 3rd Student Business Festival. The UX/UI layer adapts to how people behave and guides them through the sales journey.'
+			description: 'A case study of an AI-assisted dynamic interface, built on a live Comarch brief during the 3rd Student Business Festival. The UX/UI layer adapts to how people behave and guides them through the sales journey.',
+			alt: 'Mockup of an AI-assisted dynamic user interface from the Comarch brief.'
 		},
 		julia: {
 			title: 'Julia – virtual patient assistant',
@@ -258,6 +288,32 @@ const MoAI = (() => {
 	};
 
 	const EVENT_EN = {
+		'urban-lab-2': {
+			description: 'For the second time in a row we took 1st place at Urban Lab Challenge, this time at the 2nd edition of the hackathon, focused on health education for young men. We built PIT STOP Lublin, an app with the AI assistant “Mechanic”, awarded PLN 5,000.',
+			alt: 'MoAI team with the 1st-place prize diploma from the 2nd Urban Lab Challenge hackathon.'
+		},
+		'bhl-2026': {
+			description: 'Two MoAI teams competed at the 12th BHL hackathon in Warsaw, themed around resilience engineering. In the Software category we built the Odnalezieni app, and in the AI category the local agent FoodOps for a JetBrains task.',
+			alt: 'Two MoAI teams with participant badges at the 12th BEST Hacking League in Warsaw.'
+		},
+		'moc-kol-naukowych': {
+			title: 'Power of Student Research Clubs',
+			description: 'For five weeks we took part in the pilot Power of Student Research Clubs programme, run by Urban Lab Lublin, the City of Lublin and the Teatrikon Foundation, as one of 15 clubs from 5 Lublin universities. We worked on how our team is organised and consulted experts on the business, research and social paths MoAI could take.',
+			alt: 'MoAI presentation in the Urban Lab Lublin room during the Power of Student Research Clubs programme.'
+		},
+		'hacknation-2026': {
+			description: 'We took on a Ministry of Digital Affairs task at HackNation 2026 in Bydgoszcz. In 24 hours we built Competence Compass – an app that guides managers through employee reviews and explains what the regulations say.',
+			alt: 'MoAI team on the HackNation 2026 stage in Bydgoszcz, with a large HACK NATION sign behind them.'
+		},
+		'our-future-forum': {
+			title: '8th Our Future Forum',
+			description: 'We joined the 8th Our Future Forum at the Palace of Culture and Science in Warsaw, where thousands of pupils and students talked with people from government, business and science. We listened to debates on careers in the age of AI, disinformation and deepfakes, and joined the masterclasses.',
+			alt: 'MoAI members at the photo wall of the 8th Our Future Forum at the Palace of Culture and Science in Warsaw.'
+		},
+		'origins-federation': {
+			description: 'At the Origins Federation conference at ETH Zürich we presented our TRAPPIST-1e digital twin, the winning Hack4Sages project. Our audience included scientists and Nobel laureates, among them Didier Queloz, who co-discovered the first exoplanet orbiting a Sun-like star.',
+			alt: 'MoAI team in front of the Origins Federation Conference 2026 slide at ETH Zürich, Switzerland.'
+		},
 		'hackyeah-2026': {
 			description: 'We took part in HackYeah 2026 at TAURON Arena Kraków – Europe’s largest in-person hackathon. We worked on the Defense and Finance Without Intermediaries tasks, and in the REENTRY CTF we captured 38 of 39 flags for the second-highest score ex aequo among 70+ teams.',
 			alt: 'MoAI team holding a #HACKYEAH sign in the stands of TAURON Arena Kraków, with the hackathon floor full of participant desks behind them.'
@@ -321,7 +377,8 @@ const MoAI = (() => {
 			alt: 'MoAI team on the Ensemble AI stage in Warsaw during the final presentation.'
 		},
 		hack4sages: {
-			description: 'We won international Hack4Sages among 200+ participants from six continents. Our digital twin of TRAPPIST-1e beat teams from Harvard and Cambridge, and in September we present it at the Origins Federation conference at ETH Zürich.'
+			description: 'We won international Hack4Sages among 200+ participants from six continents. Our digital twin of TRAPPIST-1e beat teams from Harvard and Cambridge, and in September we presented it at the Origins Federation conference at ETH Zürich.',
+			alt: 'MoAI team at Hack4Sages with the digital twin of exoplanet TRAPPIST-1e.'
 		},
 		'brave-community': {
 			title: '2nd Brave Community meetup',

@@ -231,9 +231,51 @@ Dopasowanie do obecnych ścieżek zdjęć w `scripts.js` jest przy każdym wpisi
 - **Opis:** Konferencja o AI, data engineering, architekturze, cyberbezpieczeństwie i wellbeing. Wymiana doświadczeń ze środowiskiem IT.
 
 
+## Origins Federation – ETH Zürich
+
+- **Data:** wrzesień 2026
+- **Tagi:** Konferencja, Space, Nauka
+- **Zdjęcie:** `images/events/origins-federation-2026-moai-pl.webp`
+- **Opis:** Na konferencji Origins Federation w ETH Zürich zaprezentowaliśmy cyfrowego bliźniaka TRAPPIST-1e, zwycięski projekt Hack4Sages. Słuchali nas naukowcy i nobliści, w tym Didier Queloz, współodkrywca pierwszej egzoplanety krążącej wokół gwiazdy podobnej do Słońca.
+
 ## HackYeah 2026
 
 - **Data:** październik 2026
 - **Tagi:** Hackathon, CTF, Cybersecurity
 - **Zdjęcie:** `images/events/hackathon-hackyeah-2026-moai-pl.webp`
 - **Opis:** 12. edycja największego stacjonarnego hackathonu w Europie, TAURON Arena Kraków. Zadania: obronność, finanse bez pośredników i REENTRY CTF – 38 z 39 flag, drugi wynik ex aequo wśród 70+ drużyn.
+
+## VIII Our Future Forum
+
+- **Data:** listopad 2026
+- **Tagi:** Konferencja, Warszawa, AI
+- **Zdjęcie:** `images/events/our-future-forum-2026-moai-pl.webp`
+- **Opis:** Wzięliśmy udział w VIII Our Future Forum w Pałacu Kultury i Nauki w Warszawie, gdzie tysiące uczniów i studentów rozmawiały z przedstawicielami rządu, biznesu i nauki. Słuchaliśmy debat o karierze w czasach AI, dezinformacji i deepfake’ach oraz dołączyliśmy do zajęć masterclass.
+
+## Hackathon HackNation 2026
+
+- **Data:** listopad 2026
+- **Tagi:** Hackathon, GovTech, LLM
+- **Zdjęcie:** `images/events/hackathon-hacknation-2026-moai-pl.webp`
+- **Opis:** Zmierzyliśmy się z zadaniem Ministerstwa Cyfryzacji na HackNation 2026 w Bydgoszczy. W 24 godziny zbudowaliśmy Kompas Kompetencji – aplikację, która prowadzi przełożonego przez ocenę pracownika i podpowiada, co mówią przepisy.
+
+## Moc Kół Naukowych
+
+- **Data:** grudzień 2026
+- **Tagi:** Community, Lublin, Warsztaty
+- **Zdjęcie:** `images/events/moc-kol-naukowych-2026-moai-pl.webp`
+- **Opis:** Przez pięć tygodni braliśmy udział w pilotażowym programie Moc Kół Naukowych, prowadzonym przez Urban Lab Lublin, Miasto Lublin i Fundację Teatrikon, w gronie 15 kół z 5 lubelskich uczelni. Pracowaliśmy nad organizacją zespołu i konsultowaliśmy z ekspertami biznesowy, naukowy i społeczny kierunek rozwoju MoAI.
+
+## Hackathon BHL 2026
+
+- **Data:** grudzień 2026
+- **Tagi:** Hackathon, AI, Warszawa
+- **Zdjęcie:** `images/events/best-hacking-league-2026-moai-pl.webp`
+- **Opis:** Na 12. edycji hackathonu BHL w Warszawie, poświęconej inżynierii odporności, wystartowały dwie drużyny MoAI. W kategorii Software powstała aplikacja Odnalezieni, a w kategorii AI lokalny agent FoodOps na zadanie JetBrains.
+
+## Urban Lab Challenge II
+
+- **Data:** grudzień 2026
+- **Tagi:** Hackathon, GovTech, Zwycięstwo
+- **Zdjęcie:** `images/events/urban-lab-challenge-ii-2026-moai-pl.webp`
+- **Opis:** Drugi raz z rzędu zajęliśmy 1. miejsce w Urban Lab Challenge, tym razem w 2. edycji hackathonu poświęconej edukacji zdrowotnej młodych mężczyzn. Zbudowaliśmy PIT STOP Lublin, aplikację z asystentem AI „Mechanik”, nagrodzoną kwotą 5000 zł.

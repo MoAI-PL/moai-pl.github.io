@@ -112,3 +112,45 @@ Obecne placeholdery w `scripts.js` (`ai-lab`, `bizops-dashboard`, `study-buddy`,
 - **Tagi:** GovTech, RAG, Bielik
 - **Powiązane wydarzenie:** Urban Lab Challenge
 - **Opis:** Zwycięski ekosystem dla UM Lublin. Zero-cloud RAG na Bieliku i ChromaDB, głosowa dostępność i mapa POI – suwerenna AI na nieustrukturyzowanych danych miasta.
+
+## Astrobalance
+
+- **Data:** październik 2026
+- **Tagi:** Space, HealthTech, ML
+- **Powiązane wydarzenie:** NASA Space Apps Challenge 2026
+- **Opis:** Monitor zdrowia astronautów na długie misje, działający bez internetu. Uczy się, co jest normą dla danej osoby, i ostrzega, zanim pojedynczy parametr przekroczy limit. W teście wykrył 10 z 10 symulowanych infekcji, a mediana wyprzedzenia względem stałych progów klinicznych wyniosła 5 dni. Powstał na NASA Space Apps Challenge 2026.
+
+## RCB SIGNAL
+
+- **Data:** październik 2026
+- **Tagi:** GovTech, Dual Use, Crisis Tech
+- **Powiązane wydarzenie:** HackYeah 2026
+- **Opis:** Warstwa analityczna nad systemem ostrzegania RCB, zbudowana na HackYeah 2026 w ścieżce Open Defence. Prowadzi dyżurnego od wykrycia zagrożenia, przez kontrolę jakości komunikatu i zatwierdzenie przez człowieka, po symulowaną dystrybucję alertu i raport po zdarzeniu.
+
+## Kompas Kompetencji
+
+- **Data:** listopad 2026
+- **Tagi:** GovTech, LLM, HR Tech
+- **Powiązane wydarzenie:** Hackathon HackNation 2026
+- **Opis:** Przewodnik dla przełożonych w służbie cywilnej po pierwszej ocenie i ocenie okresowej: od opisu stanowiska, przez obserwacje i 49 wskaźników zachowań, po gotowy arkusz w PDF. Asystent AI wskazuje źródła w przepisach, a decyzja zawsze zostaje po stronie przełożonego. Zadanie Ministerstwa Cyfryzacji z HackNation 2026.
+
+## FoodOps
+
+- **Data:** grudzień 2026
+- **Tagi:** AI Agents, Local LLM, Resilience
+- **Powiązane wydarzenie:** Hackathon BHL 2026
+- **Opis:** Lokalny agent AI dla hurtowni żywności, który planuje wydania i dostawy, gdy zawiedzie sprzęt albo internet. Każdą liczbę w planie wylicza i sprawdza kod, a model dopytuje o braki i tłumaczy decyzje operatorowi. Powstał na BHL 2026 na zadanie JetBrains.
+
+## Odnalezieni
+
+- **Data:** grudzień 2026
+- **Tagi:** Mesh, Bluetooth, Dual Use
+- **Powiązane wydarzenie:** Hackathon BHL 2026
+- **Opis:** Gdy w kryzysie padnie sieć, telefony przekazują sobie anonimowy ślad przez Bluetooth, aż dotrze do rodziny, bez internetu i bez masztów. Odnalezieni to nasza odpowiedź na zadanie „Cyfrowa Tarcza” z BHL 2026.
+
+## PIT STOP Lublin
+
+- **Data:** grudzień 2026
+- **Tagi:** HealthTech, Chatbot, GovTech
+- **Powiązane wydarzenie:** Urban Lab Challenge II
+- **Opis:** PIT STOP Lublin w 10 minut robi młodym mężczyznom „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Z tym projektem wygraliśmy 2. edycję Urban Lab Challenge.

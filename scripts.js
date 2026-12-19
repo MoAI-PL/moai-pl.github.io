@@ -6,22 +6,35 @@ const members = [
 		tags: ['Frontend', 'Web', 'Design']
 	},
 	{
-		name: 'Damian Cybula',
-		image: 'images/member-profiles/damian.webp',
-		linkedin: 'https://www.linkedin.com/in/damian-cybula/',
-		tags: ['AI', 'Hardware', 'Bioinżynieria']
+		name: 'Bartosz Tymochowicz',
+		image: 'images/member-profiles/bartek.webp',
+		linkedin: 'https://www.linkedin.com/in/bartosz-tymochowicz/',
+		tags: ['LLM', 'Cybersecurity', 'MedTech']
+	},
+	{
+		name: 'Bianka Kalinowska',
+		image: 'images/member-profiles/bianka.webp',
+		photoPosition: '50% 0%',
+		linkedin: 'https://www.linkedin.com/in/bianka-kalinowska-672219449/',
+		tags: ['UX/UI', 'Product', 'Design']
+	},
+	{
+		name: 'Franciszek Tatarczak',
+		image: 'images/member-profiles/franek.webp',
+		linkedin: 'https://www.linkedin.com/in/tatarczak/',
+		tags: ['Backend', 'ML', 'Data Science']
 	},
 	{
 		name: 'Jakub Goleman',
 		image: 'images/member-profiles/kuba.webp',
 		linkedin: 'https://www.linkedin.com/in/jakubgoleman/',
-		tags: ['Mechanika', 'Hardware', 'Pitch']
+		tags: ['Mechanics', 'Hardware', 'Pitch']
 	},
 	{
 		name: 'Jan Domański',
 		image: 'images/member-profiles/janek.webp',
 		linkedin: 'https://www.linkedin.com/in/jandomanski77/',
-		tags: ['Biznes', 'Product', 'FinTech']
+		tags: ['Business', 'Product', 'FinTech']
 	},
 	{
 		name: 'Kacper Gałan',
@@ -30,10 +43,24 @@ const members = [
 		tags: ['Data Science', 'ML', 'Analytics']
 	},
 	{
+		name: 'Kamil Sawa',
+		image: 'images/member-profiles/kamils.webp',
+		photoPosition: '50% 0%',
+		linkedin: 'https://www.linkedin.com/in/kamil-sawa/',
+		tags: ['Data Engineering', 'AI Agents', 'SQL']
+	},
+	{
+		name: 'Kamil Utkowski',
+		image: 'images/member-profiles/kamilu.webp',
+		photoPosition: '50% 0%',
+		linkedin: 'https://www.linkedin.com/in/kamil-utkowski/',
+		tags: ['Backend', 'Python', 'Frontend']
+	},
+	{
 		name: 'Kamila Bąk',
 		image: 'images/member-profiles/kamila.webp',
 		linkedin: 'https://www.linkedin.com/in/kamila-b%C4%85k-376b69397/',
-		tags: ['Community', 'Content', 'Social Media']
+		tags: ['iOS Development', 'Product Development', 'AI Integration']
 	},
 	{
 		name: 'Karol Kowal',
@@ -48,28 +75,34 @@ const members = [
 		tags: ['Research', 'Community', 'Marketing']
 	},
 	{
-		name: 'Katarzyna Widłak',
-		image: 'images/member-profiles/kasiaw.webp',
-		linkedin: 'https://www.linkedin.com/in/katarzyna--wid%C5%82ak/',
-		tags: ['AI', 'Community', 'Research', 'Elektrotechnika']
-	},
-	{
 		name: 'Krystian Góźdź',
 		image: 'images/member-profiles/krystian.webp',
 		linkedin: 'https://www.linkedin.com/in/krystian-gozdz/',
 		tags: ['Cloud', 'Backend', 'LLM']
 	},
 	{
+		name: 'Łukasz Konieczny',
+		image: 'images/member-profiles/lukasz.webp',
+		linkedin: 'https://www.linkedin.com/in/lukasz-konieczny5/',
+		tags: ['LLM', 'NLP', 'GenAI']
+	},
+	{
 		name: 'Maja Sykuła',
 		image: 'images/member-profiles/maja.webp',
 		linkedin: 'https://www.linkedin.com/in/maja-syku%C5%82a-6a24493b7/',
-		tags: ['Events', 'Community', 'Organizacja']
+		tags: ['Events', 'Community', 'Organisation']
 	},
 	{
 		name: 'Maks Kozieł',
 		image: 'images/member-profiles/maks.webp',
 		linkedin: 'https://www.linkedin.com/in/maks-koziel/',
 		tags: ['AI', 'Growth', 'Strategy']
+	},
+	{
+		name: 'Martyna Grosiak',
+		image: 'images/member-profiles/martyna.webp',
+		linkedin: 'https://www.linkedin.com/in/martyna-grosiak-610536453',
+		tags: ['Community', 'Design', 'Architecture']
 	},
 	{
 		name: 'Mikołaj Krzywicki',
@@ -80,8 +113,8 @@ const members = [
 	{
 		name: 'Nadia Klimek',
 		image: 'images/member-profiles/nadia.webp',
-		linkedin: 'https://www.linkedin.com/in/nadia-klimek-a15652390/',
-		tags: ['NLP', 'MedTech', 'Chatbot']
+		linkedin: 'https://www.linkedin.com/in/nadia-klimek/',
+		tags: ['AI Engineering', 'Agentic Systems', 'UX/UI']
 	},
 	{
 		name: 'Piotr Niemiec',
@@ -105,7 +138,7 @@ const members = [
 		name: 'Zuzanna Marciniak',
 		image: 'images/member-profiles/zuzia.webp',
 		linkedin: 'https://www.linkedin.com/in/zuzanna-marciniak-54391938a/',
-		tags: ['UX/UI', 'Product', 'Accessibility']
+		tags: ['AI Engineering', 'Product Lead', 'Agentic UX']
 	},
 	{
 		name: 'Czekamy na Ciebie',
@@ -116,6 +149,60 @@ const members = [
 ];
 
 const projects = [
+	{
+		id: 'pitstop-lublin',
+		title: 'PIT STOP Lublin',
+		category: 'grudzień 2026',
+		description: 'PIT STOP Lublin w 10 minut robi młodym mężczyznom „przegląd techniczny” głowy, paliwa i podwozia, a asystent AI „Mechanik” prowadzi od wyniku do konkretnego kroku w Lublinie: wizyty, rozmowy albo przypomnienia. Z tym projektem wygraliśmy 2. edycję Urban Lab Challenge.',
+		image: 'images/projects/pitstop-lublin-moai-pl.webp',
+		alt: 'Okładka prezentacji PIT STOP Lublin z Urban Lab Challenge 2026: hasło „Przegląd techniczny faceta” i wskaźnik w stylu deski rozdzielczej.',
+		tags: ['HealthTech', 'Chatbot', 'GovTech']
+	},
+	{
+		id: 'foodops',
+		title: 'FoodOps',
+		category: 'grudzień 2026',
+		description: 'Lokalny agent AI dla hurtowni żywności, który planuje wydania i dostawy, gdy zawiedzie sprzęt albo internet. Każdą liczbę w planie wylicza i sprawdza kod, a model dopytuje o braki i tłumaczy decyzje operatorowi. Powstał na BHL 2026 na zadanie JetBrains.',
+		image: 'images/projects/foodops-moai-pl.webp',
+		alt: 'Okładka prezentacji FoodOps z BHL 2026: logo projektu i panel operatora po awarii chłodni.',
+		tags: ['AI Agents', 'Local LLM', 'Resilience']
+	},
+	{
+		id: 'odnalezieni',
+		title: 'Odnalezieni',
+		category: 'grudzień 2026',
+		description: 'Gdy w kryzysie padnie sieć, telefony przekazują sobie anonimowy ślad przez Bluetooth, aż dotrze do rodziny, bez internetu i bez masztów. Odnalezieni to nasza odpowiedź na zadanie „Cyfrowa Tarcza” z BHL 2026.',
+		image: 'images/projects/odnalezieni-moai-pl.webp',
+		alt: 'Okładka prezentacji Odnalezieni z BHL 2026: hasło „Gdy w czasie ewakuacji padnie sieć, i tak znajdziesz bliskich” na tle stadionu.',
+		tags: ['Mesh', 'Bluetooth', 'Dual Use']
+	},
+	{
+		id: 'kompas-kompetencji',
+		title: 'Kompas Kompetencji',
+		category: 'listopad 2026',
+		description: 'Przewodnik dla przełożonych w służbie cywilnej po pierwszej ocenie i ocenie okresowej: od opisu stanowiska, przez obserwacje i 49 wskaźników zachowań, po gotowy arkusz w PDF. Asystent AI wskazuje źródła w przepisach, a decyzja zawsze zostaje po stronie przełożonego. Zadanie Ministerstwa Cyfryzacji z HackNation 2026.',
+		image: 'images/projects/kompas-kompetencji-moai-pl.webp',
+		alt: 'Okładka prezentacji Kompasu Kompetencji z HackNation 2026 dla Ministerstwa Cyfryzacji: nazwa sprawdz.my.kompetencje i opis aplikacji.',
+		tags: ['GovTech', 'LLM', 'HR Tech']
+	},
+	{
+		id: 'astrobalance',
+		title: 'Astrobalance',
+		category: 'październik 2026',
+		description: 'Monitor zdrowia astronautów na długie misje, działający bez internetu. Uczy się, co jest normą dla danej osoby, i ostrzega, zanim pojedynczy parametr przekroczy limit. W teście wykrył 10 z 10 symulowanych infekcji, a mediana wyprzedzenia względem stałych progów klinicznych wyniosła 5 dni. Powstał na NASA Space Apps Challenge 2026.',
+		image: 'images/projects/astrobalance-moai-pl.webp',
+		alt: 'Okładka prezentacji Astrobalance z NASA Space Apps Challenge 2026: opis aplikacji, zespół i ekran telefonu z danymi zdrowotnymi.',
+		tags: ['Space', 'HealthTech', 'ML']
+	},
+	{
+		id: 'rcb-signal',
+		title: 'RCB SIGNAL',
+		category: 'październik 2026',
+		description: 'Warstwa analityczna nad systemem ostrzegania RCB, zbudowana na HackYeah 2026 w ścieżce Open Defence. Prowadzi dyżurnego od wykrycia zagrożenia, przez kontrolę jakości komunikatu i zatwierdzenie przez człowieka, po symulowaną dystrybucję alertu i raport po zdarzeniu.',
+		image: 'images/projects/rcb-signal-moai-pl.webp',
+		alt: 'Okładka prezentacji RCB SIGNAL z HackYeah 2026: hasło „Od alertu do działania” i skład zespołu MoAI.',
+		tags: ['GovTech', 'Dual Use', 'Crisis Tech']
+	},
 	{
 		id: 'braidak',
 		title: 'brAIdak',
@@ -291,6 +378,51 @@ const projects = [
 
 const events = [
 	{
+		id: 'urban-lab-2',
+		title: 'Urban Lab Challenge II',
+		category: 'grudzień 2026',
+		description: 'Drugi raz z rzędu zajęliśmy 1. miejsce w Urban Lab Challenge, tym razem w 2. edycji hackathonu poświęconej edukacji zdrowotnej młodych mężczyzn. Zbudowaliśmy PIT STOP Lublin, aplikację z asystentem AI „Mechanik”, nagrodzoną kwotą 5000 zł.',
+		image: 'images/events/urban-lab-challenge-ii-2026-moai-pl.webp',
+		alt: 'Zespół MoAI z dyplomem nagrody za 1. miejsce w 2. edycji hackathonu Urban Lab Challenge.',
+		tags: ['Hackathon', 'GovTech', 'Zwycięstwo']
+	},
+	{
+		id: 'bhl-2026',
+		title: 'Hackathon BHL 2026',
+		category: 'grudzień 2026',
+		description: 'Na 12. edycji hackathonu BHL w Warszawie, poświęconej inżynierii odporności, wystartowały dwie drużyny MoAI. W kategorii Software powstała aplikacja Odnalezieni, a w kategorii AI lokalny agent FoodOps na zadanie JetBrains.',
+		image: 'images/events/best-hacking-league-2026-moai-pl.webp',
+		alt: 'Dwie drużyny MoAI z identyfikatorami uczestników 12. edycji BEST Hacking League w Warszawie.',
+		tags: ['Hackathon', 'AI', 'Warszawa']
+	},
+	{
+		id: 'moc-kol-naukowych',
+		title: 'Moc Kół Naukowych',
+		category: 'grudzień 2026',
+		description: 'Przez pięć tygodni braliśmy udział w pilotażowym programie Moc Kół Naukowych, prowadzonym przez Urban Lab Lublin, Miasto Lublin i Fundację Teatrikon, w gronie 15 kół z 5 lubelskich uczelni. Pracowaliśmy nad organizacją zespołu i konsultowaliśmy z ekspertami biznesowy, naukowy i społeczny kierunek rozwoju MoAI.',
+		image: 'images/events/moc-kol-naukowych-2026-moai-pl.webp',
+		alt: 'Prezentacja MoAI na sali Urban Lab Lublin podczas programu Moc Kół Naukowych.',
+		tags: ['Community', 'Lublin', 'Warsztaty']
+	},
+	{
+		id: 'hacknation-2026',
+		title: 'Hackathon HackNation 2026',
+		category: 'listopad 2026',
+		description: 'Zmierzyliśmy się z zadaniem Ministerstwa Cyfryzacji na HackNation 2026 w Bydgoszczy. W 24 godziny zbudowaliśmy Kompas Kompetencji – aplikację, która prowadzi przełożonego przez ocenę pracownika i podpowiada, co mówią przepisy.',
+		image: 'images/events/hackathon-hacknation-2026-moai-pl.webp',
+		alt: 'Drużyna MoAI na scenie HackNation 2026 w Bydgoszczy, w tle duży napis HACK NATION.',
+		tags: ['Hackathon', 'GovTech', 'LLM']
+	},
+	{
+		id: 'our-future-forum',
+		title: 'VIII Our Future Forum',
+		category: 'listopad 2026',
+		description: 'Wzięliśmy udział w VIII Our Future Forum w Pałacu Kultury i Nauki w Warszawie, gdzie tysiące uczniów i studentów rozmawiały z przedstawicielami rządu, biznesu i nauki. Słuchaliśmy debat o karierze w czasach AI, dezinformacji i deepfake’ach oraz dołączyliśmy do zajęć masterclass.',
+		image: 'images/events/our-future-forum-2026-moai-pl.webp',
+		alt: 'Członkowie MoAI na ściance VIII Our Future Forum w Pałacu Kultury i Nauki w Warszawie.',
+		tags: ['Konferencja', 'Warszawa', 'AI']
+	},
+	{
 		id: 'hackyeah-2026',
 		title: 'HackYeah 2026',
 		category: 'październik 2026',
@@ -298,6 +430,15 @@ const events = [
 		image: 'images/events/hackathon-hackyeah-2026-moai-pl.webp',
 		alt: 'Zespół MoAI z tabliczką #HACKYEAH na trybunach TAURON Areny Kraków, w tle hala ze stanowiskami uczestników hackathonu.',
 		tags: ['Hackathon', 'CTF', 'Cybersecurity']
+	},
+	{
+		id: 'origins-federation',
+		title: 'Origins Federation – ETH Zürich',
+		category: 'wrzesień 2026',
+		description: 'Na konferencji Origins Federation w ETH Zürich zaprezentowaliśmy cyfrowego bliźniaka TRAPPIST-1e, zwycięski projekt Hack4Sages. Słuchali nas naukowcy i nobliści, w tym Didier Queloz, współodkrywca pierwszej egzoplanety krążącej wokół gwiazdy podobnej do Słońca.',
+		image: 'images/events/origins-federation-2026-moai-pl.webp',
+		alt: 'Zespół MoAI przed slajdem Origins Federation Conference 2026 na ETH Zürich w Szwajcarii.',
+		tags: ['Konferencja', 'Space', 'Nauka']
 	},
 	{
 		id: 'it-unplugged',
@@ -420,7 +561,7 @@ const events = [
 		id: 'hack4sages',
 		title: 'Hack4Sages',
 		category: 'marzec 2026',
-		description: 'Zwyciężyliśmy w międzynarodowym Hack4Sages wśród ponad 200 uczestników z 6 kontynentów. Nasz cyfrowy bliźniak planety TRAPPIST-1e wyprzedził zespoły z Harvardu i Cambridge, a we wrześniu prezentujemy go na konferencji Origins Federation w ETH Zürich.',
+		description: 'Zwyciężyliśmy w międzynarodowym Hack4Sages wśród ponad 200 uczestników z 6 kontynentów. Nasz cyfrowy bliźniak planety TRAPPIST-1e wyprzedził zespoły z Harvardu i Cambridge, a we wrześniu zaprezentowaliśmy go na konferencji Origins Federation w ETH Zürich.',
 		image: 'images/events/hack4sages-2026-moai-pl.webp',
 		alt: 'Zespół MoAI na hackathonie Hack4Sages przy cyfrowym bliźniaku egzoplanety TRAPPIST-1e.',
 		tags: ['Hackathon', 'Space', 'Zwycięstwo']
@@ -714,6 +855,8 @@ function renderMembers(targetId, {
 			img.className = 'member-card__photo';
 			img.src = basePath + member.image;
 			img.alt = member.name;
+			// Optional per-photo crop for tightly framed portraits.
+			if (member.photoPosition) img.style.objectPosition = member.photoPosition;
 			img.loading = 'lazy';
 			img.draggable = false;
 			img.setAttribute('data-protect', 'true');

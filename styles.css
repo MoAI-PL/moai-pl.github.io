@@ -656,6 +656,8 @@ button.nav__link {
 	width: 100%;
 	height: 220px;
 	object-fit: cover;
+	/* Keep heads in frame: crop mostly from the bottom of portrait photos. */
+	object-position: 50% 20%;
 	display: block;
 	transition: transform var(--transition), filter var(--transition);
 }
